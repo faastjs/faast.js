@@ -103,7 +103,7 @@
         "@types/yauzl": "3.4.0",
         "ava": "8.6.0",
         "c8": "^12.0.0",
-        "commitizen": "5.0.2",
+        "commitizen": "5.1.0",
         "cz-conventional-changelog": "5.0.1",
         "lolex": "6.0.0",
         "papaparse": "5.7.1",
