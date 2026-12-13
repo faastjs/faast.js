@@ -96,7 +96,7 @@
         "@types/lolex": "5.1.6",
         "@types/memory-fs": "0.3.7",
         "@types/node": "26.6.12",
-        "@types/papaparse": "5.5.2",
+        "@types/papaparse": "5.5.3",
         "@types/tar-stream": "3.1.5",
         "@types/uuid": "11.0.0",
         "@types/webpack-node-externals": "3.0.4",
