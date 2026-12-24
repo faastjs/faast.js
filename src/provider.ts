@@ -42,7 +42,7 @@ export interface CommonOptions {
      * If a child process is not created, faast runs in the same node instance
      * as the user code and may not execute in a timely fashion because user
      * code may
-     * {@link https://nodejs.org/en/docs/guides/dont-block-the-event-loop/ | block the event loop}.
+     * {@link https://nodejs.org/en/learn/asynchronous-work/dont-block-the-event-loop | block the event loop}.
      * Creating a child process for user code allows faast.js to continue
      * executing even if user code never yields. This provides better
      * reliability and functionality:
