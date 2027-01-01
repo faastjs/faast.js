@@ -10,7 +10,7 @@ There's a natural way to use faast.js to maximize developer productivity:
 
 1. Design a regular JS/TS module and export functions with arguments that are safe for `JSON.stringify`.
 
-2. Write tests for your module and use all the great debugging tools you're used to, like [node inspector](https://nodejs.org/en/docs/guides/debugging-getting-started/), Chrome DevTools, and Visual Studio Code.
+2. Write tests for your module and use all the great debugging tools you're used to, like [node inspector](https://nodejs.org/en/learn/getting-started/debugging), Chrome DevTools, and Visual Studio Code.
 
 3. Use the `"local"` provider to test your function as a faast.js module. In this mode your invocations execute in local processes. Debug any issues using standard debugging tools you know and love. Make sure your functions are idempotent by invoking them multiple times concurrently with the same arguments.
 
